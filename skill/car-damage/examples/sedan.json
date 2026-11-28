@@ -1,0 +1,92 @@
+{
+  "example": true,
+  "body_type": "sedan",
+  "vehicle": {
+    "make": "Škoda",
+    "model": "Octavia",
+    "plate": "5AB 1234",
+    "color": "#8b9299",
+    "vin": "TMBEXAMPLE0000001",
+    "mileage_km": 48210
+  },
+  "rental": {
+    "company": "ukazkova-pujcovna",
+    "agreement_no": "RA-2026-118204",
+    "terms_url": "https://example.com/obchodni-podminky",
+    "helplines": [
+      {
+        "label": "Asistence při nehodě",
+        "phone": "+420 000 000 000",
+        "hours": "nonstop"
+      },
+      {
+        "label": "Zákaznická linka",
+        "phone": "+420 000 000 001",
+        "hours": "po až pá 8 až 18"
+      }
+    ]
+  },
+  "report": {
+    "id": "PV-2026-0412",
+    "date": "26. 11. 2026",
+    "due": "3. 12. 2026",
+    "location": "Praha, letiště",
+    "inspector": "J. Novák"
+  },
+  "damages": [
+    {
+      "pin": "door_front_left.lower.rear",
+      "type": "scratch",
+      "severity": "moderate",
+      "status": "new",
+      "size_cm": 18,
+      "note": "Vodorovný škrábanec až na základ, pravděpodobně od sloupku."
+    },
+    {
+      "pin": "front_bumper.lower.left",
+      "type": "paint",
+      "severity": "minor",
+      "status": "existing",
+      "size_cm": 6,
+      "note": "Odřený lak na spodní hraně."
+    },
+    {
+      "pin": "fender_front_left.upper.center",
+      "type": "dent",
+      "severity": "moderate",
+      "status": "new",
+      "size_cm": 5,
+      "note": "Mělká promáčklina bez poškození laku."
+    },
+    {
+      "pin": "windshield.middle.right",
+      "type": "chip",
+      "severity": "minor",
+      "status": "existing",
+      "note": "Odštípnutí od kamínku mimo zorné pole řidiče."
+    },
+    {
+      "pin": "rear_bumper.middle.left",
+      "type": "crack",
+      "severity": "severe",
+      "status": "new",
+      "size_cm": 11,
+      "note": "Prasklý plast, uvolněný roh nárazníku."
+    },
+    {
+      "pin": "wheel_front_left.middle.center",
+      "type": "scratch",
+      "severity": "minor",
+      "status": "new",
+      "note": "Odřený okraj disku od obrubníku."
+    },
+    {
+      "interior": "seat_rear",
+      "type": "stain",
+      "severity": "minor",
+      "status": "new",
+      "size_cm": 8,
+      "note": "Skvrna na sedáku za spolujezdcem."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "example": true,
+  "body_type": "convertible",
+  "vehicle": {
+    "make": "Mazda",
+    "model": "MX-5",
+    "plate": "1AZ 2205",
+    "color": "#a3121c",
+    "vin": "EXAMPLE0418000000",
+    "mileage_km": 31800
+  },
+  "rental": {
+    "company": "ukazkova-pujcovna",
+    "agreement_no": "RA-2026-110418",
+    "terms_url": "https://example.com/obchodni-podminky",
+    "helplines": [
+      {
+        "label": "Asistence při nehodě",
+        "phone": "+420 000 000 000",
+        "hours": "nonstop"
+      },
+      {
+        "label": "Zákaznická linka",
+        "phone": "+420 000 000 001",
+        "hours": "po až pá 8 až 18"
+      }
+    ]
+  },
+  "report": {
+    "id": "PV-2026-0418",
+    "date": "5. 7. 2026",
+    "returned": "12. 7. 2026",
+    "location": "Brno, hlavní nádraží",
+    "inspector": "J. Novák"
+  },
+  "damages": [
+    {
+      "pin": "roof.middle.center",
+      "type": "other",
+      "severity": "moderate",
+      "status": "new",
+      "size_cm": 4,
+      "note": "Natržená plátěná střecha."
+    },
+    {
+      "pin": "door_front_left.middle.center",
+      "type": "dent",
+      "severity": "minor",
+      "status": "existing",
+      "size_cm": 3,
+      "note": "Důlek od dveří sousedního vozu."
+    },
+    {
+      "pin": "trunk_lid.middle.center",
+      "type": "scratch",
+      "severity": "minor",
+      "status": "new",
+      "size_cm": 11,
+      "note": "Škrábanec od zavazadla."
+    },
+    {
+      "pin": "wheel_front_right.middle.center",
+      "type": "scratch",
+      "severity": "moderate",
+      "status": "new",
+      "note": "Odřený disk o obrubník."
+    },
+    {
+      "pin": "windshield.upper.center",
+      "type": "chip",
+      "severity": "minor",
+      "status": "existing",
+      "note": "Odštípnutí od kamínku."
+    }
+  ]
+}

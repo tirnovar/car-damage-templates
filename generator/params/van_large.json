@@ -1,0 +1,321 @@
+{
+ "length": 5.998,
+ "width": 2.05,
+ "height": 2.524,
+ "wheelbase": 4.035,
+ "front_overhang": 0.948,
+ "ground_clearance": 0.27,
+ "wheel_diameter": 0.682,
+ "hood_length": 0.724,
+ "roof_length": 4.2,
+ "windshield_angle": 47,
+ "rear_window_angle": 86,
+ "door_count": 4,
+ "rear_type": "van_box",
+ "bed_length": 0.0,
+ "shape": {
+  "cladding": true,
+  "tints": {
+   "b_pillar": null,
+   "c_pillar": null,
+   "front_bumper": "black",
+   "rear_bumper": "black"
+  },
+  "mirror_tall": 3.0,
+  "antenna_x": null,
+  "fuel_door": false,
+  "handle_z": 1.12,
+  "rail_wall": [
+   0.18,
+   1.45
+  ],
+  "barn_doors": true,
+  "flat_tail": true,
+  "wall_t": [
+   0.0,
+   0.22,
+   0.58,
+   0.72
+  ],
+  "side_glass_rows": 2,
+  "rear_glass_rows": [
+   1,
+   2
+  ],
+  "rear_frame": 0.14,
+  "levels": [
+   0.13,
+   0.295,
+   0.46,
+   0.63
+  ],
+  "upper_levels": [
+   0.36,
+   0.7
+  ],
+  "front_levels": [
+   0.31,
+   0.453,
+   0.494,
+   0.724,
+   0.83,
+   0.906
+  ],
+  "rear_levels": [
+   0.42,
+   0.57,
+   0.76,
+   0.9,
+   1.02,
+   1.13
+  ],
+  "edge": [
+   0.02,
+   0.03
+  ],
+  "grille": [
+   3,
+   4
+  ],
+  "slats": "bars",
+  "hood_face": 5,
+  "face_columns": [
+   0.0,
+   0.35,
+   0.692,
+   0.76
+  ],
+  "tail_columns": [
+   0.0,
+   0.3,
+   0.6,
+   0.8
+  ],
+  "headlight_level": 5,
+  "headlight_tall": false,
+  "headlight_tip": 0.13,
+  "headlight_end": "n5",
+  "headlight_wedge": [
+   0.0,
+   -0.045
+  ],
+  "intake_rows": [
+   1,
+   2
+  ],
+  "intake_column": 4,
+  "front_plate_z": 0.318,
+  "rear_bumper_level": 2,
+  "rear_dark_rows": 3,
+  "taillight": [
+   4,
+   4
+  ],
+  "taillight_tall": true,
+  "taillight_wall": 1,
+  "taillight_end": "t2",
+  "tail_sign": "bar",
+  "rear_plate_z": 0.89,
+  "reflector_z": 0.48,
+  "rear_rib": false,
+  "windshield_bow": 0.15,
+  "rear_window_bow": 0.02,
+  "nose_bow": 0.05,
+  "tail_bow": 0.02,
+  "nose_square": 0.88,
+  "tail_square": 0.92,
+  "tumblehome": 0.14,
+  "b_pillar_x": 2.1,
+  "front_door_x": 1.0,
+  "rear_door": -1.42,
+  "rear_pillar": 0.3,
+  "tail_lean": 0.06,
+  "profile": {
+   "top": [
+    [
+     0.18,
+     1.1
+    ],
+    [
+     0.45,
+     1.21
+    ],
+    [
+     0.724,
+     1.34
+    ],
+    [
+     1.6,
+     2.27
+    ],
+    [
+     1.9,
+     2.36
+    ],
+    [
+     2.3,
+     2.41
+    ],
+    [
+     3.5,
+     2.46
+    ],
+    [
+     5.0,
+     2.5
+    ],
+    [
+     5.86,
+     2.51
+    ],
+    [
+     6.3,
+     2.51
+    ]
+   ],
+   "shoulder": [
+    [
+     0,
+     1.105
+    ],
+    [
+     0.33,
+     1.128
+    ],
+    [
+     0.6,
+     1.19
+    ],
+    [
+     0.874,
+     1.25
+    ],
+    [
+     1.2,
+     1.235
+    ],
+    [
+     5.998,
+     1.235
+    ]
+   ],
+   "nose": [
+    [
+     0.3,
+     0.05
+    ],
+    [
+     0.36,
+     0.0
+    ],
+    [
+     0.6,
+     0.0
+    ],
+    [
+     0.72,
+     0.02
+    ],
+    [
+     0.84,
+     0.06
+    ],
+    [
+     0.98,
+     0.12
+    ],
+    [
+     1.1,
+     0.18
+    ]
+   ],
+   "tail": [
+    [
+     0.3,
+     0.03
+    ],
+    [
+     0.36,
+     0.0
+    ],
+    [
+     0.57,
+     0.0
+    ],
+    [
+     0.6,
+     0.05
+    ],
+    [
+     1.235,
+     0.06
+    ]
+   ],
+   "roof_x": [
+    1.6,
+    5.86
+   ]
+  },
+  "grille_frame": false,
+  "grille_wall": "black",
+  "slat_tint": "black",
+  "badge": [
+   0.61,
+   0.065,
+   0.065
+  ],
+  "mirror_tint": "black",
+  "mirror_box": true,
+  "low_layout_level": 1,
+  "grille_columns": 2,
+  "face_lean": [
+   [
+    3,
+    0.81
+   ],
+   [
+    4,
+    1.0
+   ],
+   [
+    5,
+    0.95
+   ],
+   [
+    7,
+    1.24
+   ],
+   [
+    8,
+    1.26
+   ]
+  ],
+  "bumper_body": [
+   [
+    2,
+    0,
+    3
+   ],
+   [
+    3,
+    2,
+    3
+   ],
+   [
+    4,
+    0,
+    7
+   ]
+  ],
+  "grille_bars": 4,
+  "bumper_body_side": [
+   [
+    4,
+    "fa0"
+   ]
+  ],
+  "headlight_modules": "reflector",
+  "headlight_floor": "rim",
+  "soft_edges": 0.3
+ }
+}

@@ -1,0 +1,77 @@
+{
+  "example": true,
+  "body_type": "hatchback",
+  "vehicle": {
+    "make": "Volkswagen",
+    "model": "Golf",
+    "plate": "3BC 4821",
+    "color": "#8f1418",
+    "vin": "TMBEXAMPLE0000001",
+    "mileage_km": 31540
+  },
+  "rental": {
+    "company": "ukazkova-pujcovna",
+    "agreement_no": "RA-2026-118377",
+    "terms_url": "https://example.com/obchodni-podminky",
+    "helplines": [
+      {
+        "label": "Asistence při nehodě",
+        "phone": "+420 000 000 000",
+        "hours": "nonstop"
+      },
+      {
+        "label": "Zákaznická linka",
+        "phone": "+420 000 000 001",
+        "hours": "po až pá 8 až 18"
+      }
+    ]
+  },
+  "report": {
+    "id": "PV-2026-0413",
+    "date": "14. 10. 2026",
+    "returned": "18. 10. 2026",
+    "location": "Brno, hlavní nádraží",
+    "inspector": "J. Novák"
+  },
+  "damages": [
+    {
+      "pin": "tailgate.lower.center",
+      "type": "dent",
+      "severity": "moderate",
+      "status": "new",
+      "size_cm": 9,
+      "note": "Promáčklina pod zadní SPZ po couvání."
+    },
+    {
+      "pin": "door_rear_right.middle.center",
+      "type": "scratch",
+      "severity": "minor",
+      "status": "existing",
+      "size_cm": 22,
+      "note": "Povrchový škrábanec, lze vyleštit."
+    },
+    {
+      "pin": "mirror_left.middle.center",
+      "type": "crack",
+      "severity": "severe",
+      "status": "new",
+      "note": "Prasklý kryt zrcátka, sklo drží."
+    },
+    {
+      "pin": "front_bumper.lower.right",
+      "type": "paint",
+      "severity": "minor",
+      "status": "existing",
+      "size_cm": 8,
+      "note": "Odřený spodní ret."
+    },
+    {
+      "pin": "quarter_panel_left.middle.rear",
+      "type": "scratch",
+      "severity": "moderate",
+      "status": "new",
+      "size_cm": 14,
+      "note": "Škrábanec až na základ nad zadním světlem."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "example": true,
+  "body_type": "estate",
+  "vehicle": {
+    "make": "Škoda",
+    "model": "Octavia Combi",
+    "plate": "2SD 7716",
+    "color": "#5d6b78",
+    "vin": "EXAMPLE0415000000",
+    "mileage_km": 58300
+  },
+  "rental": {
+    "company": "ukazkova-pujcovna",
+    "agreement_no": "RA-2026-110415",
+    "terms_url": "https://example.com/obchodni-podminky",
+    "helplines": [
+      {
+        "label": "Asistence při nehodě",
+        "phone": "+420 000 000 000",
+        "hours": "nonstop"
+      },
+      {
+        "label": "Zákaznická linka",
+        "phone": "+420 000 000 001",
+        "hours": "po až pá 8 až 18"
+      }
+    ]
+  },
+  "report": {
+    "id": "PV-2026-0415",
+    "date": "22. 8. 2026",
+    "returned": "29. 8. 2026",
+    "location": "Ostrava, letiště",
+    "inspector": "J. Novák"
+  },
+  "damages": [
+    {
+      "pin": "fender_front_right.lower.front",
+      "type": "scratch",
+      "severity": "minor",
+      "status": "existing",
+      "size_cm": 8,
+      "note": "Odřený lem blatníku."
+    },
+    {
+      "pin": "hood.middle.center",
+      "type": "chip",
+      "severity": "minor",
+      "status": "new",
+      "note": "Odštípnutý lak od kamínku."
+    },
+    {
+      "pin": "door_rear_left.middle.center",
+      "type": "dent",
+      "severity": "moderate",
+      "status": "new",
+      "size_cm": 6,
+      "note": "Promáčklina od nákupního vozíku."
+    },
+    {
+      "pin": "tailgate.middle.center",
+      "type": "scratch",
+      "severity": "moderate",
+      "status": "new",
+      "size_cm": 22,
+      "note": "Rýha od nakládání."
+    },
+    {
+      "pin": "rear_bumper.lower.left",
+      "type": "paint",
+      "severity": "minor",
+      "status": "existing",
+      "size_cm": 5,
+      "note": "Odřený lak na rohu."
+    }
+  ]
+}

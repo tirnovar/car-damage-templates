@@ -1,0 +1,16 @@
+{
+  "length": 4.8,
+  "width": 1.92,
+  "height": 1.7,
+  "wheelbase": 2.82,
+  "front_overhang": 0.93,
+  "ground_clearance": 0.2,
+  "wheel_diameter": 0.75,
+  "hood_length": 1.2,
+  "roof_length": 2.25,
+  "windshield_angle": 33,
+  "rear_window_angle": 60,
+  "door_count": 4,
+  "rear_type": "hatch",
+  "bed_length": 0.0
+}

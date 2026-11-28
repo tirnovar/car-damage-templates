@@ -1,0 +1,77 @@
+{
+  "example": true,
+  "body_type": "van_large",
+  "vehicle": {
+    "make": "Fiat",
+    "model": "Ducato L3H2",
+    "plate": "6BL 0458",
+    "color": "#eceeef",
+    "vin": "EXAMPLE0417000000",
+    "mileage_km": 203900
+  },
+  "rental": {
+    "company": "ukazkova-pujcovna",
+    "agreement_no": "RA-2026-110417",
+    "terms_url": "https://example.com/obchodni-podminky",
+    "helplines": [
+      {
+        "label": "Asistence při nehodě",
+        "phone": "+420 000 000 000",
+        "hours": "nonstop"
+      },
+      {
+        "label": "Zákaznická linka",
+        "phone": "+420 000 000 001",
+        "hours": "po až pá 8 až 18"
+      }
+    ]
+  },
+  "report": {
+    "id": "PV-2026-0417",
+    "date": "17. 3. 2026",
+    "returned": "19. 3. 2026",
+    "location": "Praha, Florenc",
+    "inspector": "J. Novák"
+  },
+  "damages": [
+    {
+      "pin": "sliding_door_right.lower.center",
+      "type": "scratch",
+      "severity": "moderate",
+      "status": "new",
+      "size_cm": 60,
+      "note": "Dlouhá rýha od rampy."
+    },
+    {
+      "pin": "quarter_panel_left.middle.rear",
+      "type": "dent",
+      "severity": "moderate",
+      "status": "existing",
+      "size_cm": 18,
+      "note": "Promáčklina na zadním rohu."
+    },
+    {
+      "pin": "tailgate.middle.right",
+      "type": "dent",
+      "severity": "minor",
+      "status": "new",
+      "size_cm": 5,
+      "note": "Důlek na pravém křídle dveří."
+    },
+    {
+      "pin": "mirror_right.middle.center",
+      "type": "crack",
+      "severity": "severe",
+      "status": "new",
+      "note": "Prasklý kryt zrcátka."
+    },
+    {
+      "pin": "front_bumper.lower.right",
+      "type": "scratch",
+      "severity": "minor",
+      "status": "existing",
+      "size_cm": 15,
+      "note": "Odřený plast."
+    }
+  ]
+}

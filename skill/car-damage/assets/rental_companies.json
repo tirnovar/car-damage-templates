@@ -1,0 +1,23 @@
+{
+  "hertz": {
+    "name": "Hertz"
+  },
+  "sixt": {
+    "name": "Sixt"
+  },
+  "okmobility": {
+    "name": "OK Mobility"
+  },
+  "europcar": {
+    "name": "Europcar"
+  },
+  "topcar": {
+    "name": "TopCar"
+  },
+  "budget": {
+    "name": "Budget"
+  },
+  "ukazkova-pujcovna": {
+    "name": "Ukázková půjčovna s.r.o."
+  }
+}

@@ -1,0 +1,13 @@
+node_modules/
+__pycache__/
+*.blend1
+tests/out/
+.DS_Store
+.code-review-graph/
+.impeccable/
+site/
+# working screenshots stay local; the browser tests read one of them as a stand-in photo
+screenshots/*
+!screenshots/sedan_left.png
+# stray folders from a Blender run
+<bpy_struct*/

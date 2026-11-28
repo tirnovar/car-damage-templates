@@ -1,0 +1,85 @@
+{
+  "example": true,
+  "body_type": "van",
+  "vehicle": {
+    "make": "Volkswagen",
+    "model": "Transporter",
+    "plate": "4AK 3390",
+    "color": "#e9ebec",
+    "vin": "EXAMPLE0416000000",
+    "mileage_km": 121400
+  },
+  "rental": {
+    "company": "ukazkova-pujcovna",
+    "agreement_no": "RA-2026-110416",
+    "terms_url": "https://example.com/obchodni-podminky",
+    "helplines": [
+      {
+        "label": "Asistence při nehodě",
+        "phone": "+420 000 000 000",
+        "hours": "nonstop"
+      },
+      {
+        "label": "Zákaznická linka",
+        "phone": "+420 000 000 001",
+        "hours": "po až pá 8 až 18"
+      }
+    ]
+  },
+  "report": {
+    "id": "PV-2026-0416",
+    "date": "9. 6. 2026",
+    "returned": "11. 6. 2026",
+    "location": "Praha, Florenc",
+    "inspector": "J. Novák"
+  },
+  "damages": [
+    {
+      "pin": "sliding_door_right.middle.center",
+      "type": "dent",
+      "severity": "moderate",
+      "status": "new",
+      "size_cm": 14,
+      "note": "Promáčklina od sloupku."
+    },
+    {
+      "pin": "front_bumper.lower.left",
+      "type": "scratch",
+      "severity": "minor",
+      "status": "existing",
+      "size_cm": 12,
+      "note": "Odřený roh nárazníku."
+    },
+    {
+      "pin": "door_front_left.middle.center",
+      "type": "scratch",
+      "severity": "minor",
+      "status": "new",
+      "size_cm": 9,
+      "note": "Škrábanec od klíče."
+    },
+    {
+      "pin": "tailgate.lower.center",
+      "type": "dent",
+      "severity": "severe",
+      "status": "new",
+      "size_cm": 30,
+      "note": "Hluboká promáčklina po couvání."
+    },
+    {
+      "pin": "roof.middle.rear",
+      "type": "paint",
+      "severity": "minor",
+      "status": "existing",
+      "note": "Matný lak po nosiči."
+    },
+    {
+      "interior": "cargo",
+      "type": "scratch",
+      "severity": "minor",
+      "status": "existing",
+      "size_cm": 40,
+      "note": "Rýhy v podlaze nákladového prostoru od palet."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "example": true,
+  "body_type": "suv_compact",
+  "vehicle": {
+    "make": "Škoda",
+    "model": "Karoq",
+    "plate": "7DE 9053",
+    "color": "#1d2a3a",
+    "vin": "TMBEXAMPLE0000001",
+    "mileage_km": 67900
+  },
+  "rental": {
+    "company": "ukazkova-pujcovna",
+    "agreement_no": "RA-2026-119012",
+    "terms_url": "https://example.com/obchodni-podminky",
+    "helplines": [
+      {
+        "label": "Asistence při nehodě",
+        "phone": "+420 000 000 000",
+        "hours": "nonstop"
+      },
+      {
+        "label": "Zákaznická linka",
+        "phone": "+420 000 000 001",
+        "hours": "po až pá 8 až 18"
+      }
+    ]
+  },
+  "report": {
+    "id": "PV-2026-0414",
+    "date": "3. 9. 2026",
+    "returned": "10. 9. 2026",
+    "location": "Praha, letiště",
+    "inspector": "J. Novák"
+  },
+  "damages": [
+    {
+      "pin": "fender_front_right.lower.front",
+      "type": "scratch",
+      "severity": "minor",
+      "status": "existing",
+      "size_cm": 10,
+      "note": "Odřený plastový lem podběhu."
+    },
+    {
+      "pin": "hood.middle.center",
+      "type": "chip",
+      "severity": "minor",
+      "status": "new",
+      "note": "Tři odštípnutí laku od kamínků."
+    },
+    {
+      "pin": "door_front_left.middle.center",
+      "type": "dent",
+      "severity": "moderate",
+      "status": "new",
+      "size_cm": 7,
+      "note": "Promáčklina od dveří sousedního vozu."
+    },
+    {
+      "pin": "taillight_right.middle.center",
+      "type": "crack",
+      "severity": "severe",
+      "status": "new",
+      "note": "Prasklý kryt světla, zatéká."
+    },
+    {
+      "pin": "roof.middle.rear",
+      "type": "scratch",
+      "severity": "moderate",
+      "status": "new",
+      "size_cm": 30,
+      "note": "Rýhy od střešního nosiče."
+    },
+    {
+      "pin": "d_pillar_left.middle.center",
+      "type": "paint",
+      "severity": "minor",
+      "status": "existing",
+      "size_cm": 4,
+      "note": "Matné místo po neodborné opravě."
+    },
+    {
+      "interior": "door_trim",
+      "type": "tear",
+      "severity": "moderate",
+      "status": "new",
+      "size_cm": 3,
+      "note": "Natržená výplň zadních dveří vpravo u madla."
+    }
+  ]
+}
