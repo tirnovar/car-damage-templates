@@ -166,3 +166,9 @@ After a change to the skill, rebuild the package for the app. A unit test fails 
 - `suv_full` and `pickup` have parameters in the generator but no built template yet.
 - Photos are read only where the page can ask Claude. Elsewhere they are kept and the damage on them is marked by hand.
 - Everyone who can open a catalog sees every rental in it, with plates and VINs. Hand outsiders a single report, not the catalog.
+
+## License
+
+[MIT](LICENSE). Take it, change it, build on it. The license covers everything in the repository: the skill, the generator, the car templates and the sample reports.
+
+three.js is not part of the repository. The page loads it from a CDN, under its own MIT license.
