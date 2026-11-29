@@ -89,11 +89,19 @@ Then open `http://127.0.0.1:8000/`. Add `--lang en` to either command for the En
 
 ## Use it as a skill
 
-Copy the skill folder to where Claude Code looks for personal skills. `-L` matters: it copies the templates the folder links to.
+**In Claude Code.** Copy the skill folder to where Claude Code looks for personal skills. `-L` matters: it copies the templates the folder links to.
 
 ```bash
 cp -RL skill/car-damage ~/.claude/skills/car-damage
 ```
+
+**In the Claude app.** Upload the packaged skill once:
+
+1. Download [`car-damage.zip`](https://github.com/tirnovar/car-damage-templates/raw/main/dist/car-damage.zip) (3.3 MB).
+2. On claude.ai open [Customize > Skills](https://claude.ai/customize/skills), press "+", then "+ Create skill" and "Upload a skill", and pick the ZIP.
+3. Check that "Code execution and file creation" is on in Settings > Capabilities. Skills do not run without it.
+
+The skill was built and tested with Claude Code. In a chat in the app the same script builds the same page, but that path is not tested yet, on the phone apps in particular, and the catalog's shared database and stored photos depend on how the page is published.
 
 Then talk to Claude:
 
@@ -128,6 +136,7 @@ One complete sample per body type is in [`skill/car-damage/examples/`](skill/car
 | `templates/` | The built templates: a `.glb` and a `.zones.json` per body type, plus preview renders |
 | `generator/` | The Blender script that builds a template from the parameters in `generator/params/` |
 | `tests/` | Unit tests of the templates and the skill, and browser suites for ten device profiles |
+| `dist/` | The skill packaged for upload to the Claude app |
 
 Rebuilding a template needs Blender (built with 5.3):
 
@@ -144,6 +153,12 @@ python3 -m unittest discover -s tests
 ```
 
 The browser suites in `tests/browser/` need Playwright with Chromium and WebKit. The commands are at the top of each file.
+
+After a change to the skill, rebuild the package for the app. A unit test fails while it is out of date.
+
+```bash
+(cd skill && zip -rq -X -FS ../dist/car-damage.zip car-damage -x '*/previews/*' '*/__pycache__/*' '*.DS_Store')
+```
 
 ## Limits
 

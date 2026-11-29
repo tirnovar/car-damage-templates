@@ -213,6 +213,7 @@ def main():
             out = build(reports[0], a.standalone, a.lang)
     except ValueError as e:
         sys.exit("report rejected:\n%s" % e)
+    Path(a.out).parent.mkdir(parents=True, exist_ok=True)   # -o site/index.html on a fresh clone, out/catalog.html in a sandbox
     Path(a.out).write_text(out)
     if a.catalog:
         folder = Path(a.out).parent / "templates"

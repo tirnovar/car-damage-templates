@@ -1,8 +1,10 @@
 """The skill builds a report page for every example and refuses bad input."""
 import json
+import os
 import re
 import sys
 import unittest
+import zipfile
 from pathlib import Path
 
 SKILL = Path(__file__).resolve().parent.parent / "skill" / "car-damage"
@@ -154,6 +156,23 @@ class SkillTest(unittest.TestCase):
         with self.assertRaises(ValueError) as e:
             build_report.check(report, row=True)
         self.assertIn("report.id", str(e.exception))
+
+    def test_the_app_package_is_current(self):
+        """dist/car-damage.zip is what people upload to the Claude app: the skill as it is now, within the app's limits."""
+        front = (SKILL / "SKILL.md").read_text().split("---")[1]
+        self.assertLessEqual(len(re.search(r"^description: (.*)$", front, re.M).group(1)), 200)
+        want = {}
+        for root, _, files in os.walk(SKILL, followlinks=True):      # assets/templates is a link
+            if {"previews", "__pycache__"} & set(Path(root).parts):
+                continue
+            for name in files:
+                if name != ".DS_Store":
+                    want["car-damage/" + (Path(root) / name).relative_to(SKILL).as_posix()] = (Path(root) / name).read_bytes()
+        with zipfile.ZipFile(SKILL.parent.parent / "dist" / "car-damage.zip") as z:
+            packed = {n: z.read(n) for n in z.namelist() if not n.endswith("/")}
+        hint = "rebuild dist/car-damage.zip, the command is in README.md"
+        self.assertEqual(sorted(packed), sorted(want), hint)
+        self.assertFalse([n for n in want if packed[n] != want[n]], hint)
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,6 +1,6 @@
 ---
 name: car-damage
-description: Document damage on a rental car as an interactive 3D report. Use when someone describes or photographs scratches, dents, cracks, stains, burns or missing parts on a hire vehicle, outside or inside, at pick-up or return and wants them recorded, compared or shown on the car. Produces a three.js page with a realistic car template, numbered damage pins on named body zones and a list of interior damage.
+description: Document damage on a rental car as an interactive 3D report. Use when someone describes or photographs scratches, dents, stains or missing parts on a hire car at pick-up or return.
 ---
 
 # Car damage report
