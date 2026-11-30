@@ -9,5 +9,9 @@ site/
 # working screenshots stay local; the browser tests read one of them as a stand-in photo
 screenshots/*
 !screenshots/sedan_left.png
+# private project notes
+NOTES.md
 # stray folders from a Blender run
 <bpy_struct*/
+# working notes, tools and reference photos stay local: the photos are other people's, kept only to trace from
+podklady/
